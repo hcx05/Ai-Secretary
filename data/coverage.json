@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:01:10Z",
+ "generated": "2026-12-10T14:01:35Z",
  "date": "2026-12-10",
  "sources_ok": 46,
  "sources_total": 46,
@@ -11,13 +11,13 @@
   "需登入的社群與付費牆內容"
  ],
  "totals": {
-  "fetched": 238,
-  "input": 278,
+  "fetched": 240,
+  "input": 280,
   "seen": 13,
   "recent": 121,
-  "dup_url": 29,
+  "dup_url": 31,
   "dup_title": 4,
-  "seen_similar": 2,
+  "seen_similar": 1,
   "output": 111,
   "shortlist": 40
  },
@@ -28,7 +28,7 @@
    "count": 2,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -159,7 +159,7 @@
    "count": 23,
    "error": null,
    "shortlisted": 2,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -287,10 +287,10 @@
   "deepmind_blog": {
    "type": "rss",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -421,7 +421,7 @@
    "count": 10,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -549,10 +549,10 @@
   "huggingface_blog": {
    "type": "rss",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": null,
-   "shortlisted": 3,
-   "fetched": "2026-12-10T12:01:10Z",
+   "shortlisted": 4,
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -683,7 +683,7 @@
    "count": 10,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -814,7 +814,7 @@
    "count": 30,
    "error": null,
    "shortlisted": 4,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -945,7 +945,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1076,7 +1076,7 @@
    "count": 20,
    "error": null,
    "shortlisted": 2,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1207,7 +1207,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1338,7 +1338,7 @@
    "count": 1,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1469,7 +1469,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1600,7 +1600,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1731,7 +1731,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1862,7 +1862,7 @@
    "count": 3,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -1990,10 +1990,10 @@
   "trailofbits": {
    "type": "rss",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -2124,7 +2124,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -2255,7 +2255,7 @@
    "count": 2,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -2386,7 +2386,7 @@
    "count": 10,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -2517,7 +2517,7 @@
    "count": 13,
    "error": null,
    "shortlisted": 3,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -2645,13 +2645,12 @@
   "hn": {
    "type": "hn",
    "ok": true,
-   "count": 31,
+   "count": 30,
    "error": null,
-   "shortlisted": 6,
-   "fetched": "2026-12-10T12:01:10Z",
-   "success_rate": 0.95,
+   "shortlisted": 7,
+   "fetched": "2026-12-10T14:01:35Z",
+   "success_rate": 0.958,
    "history": [
-    false,
     true,
     true,
     false,
@@ -2763,6 +2762,7 @@
     true,
     true,
     false,
+    true,
     true,
     true,
     true,
@@ -2778,7 +2778,7 @@
    "ok": true,
    "count": 60,
    "error": null,
-   "shortlisted": 4,
+   "shortlisted": 3,
    "fetched": "2026-12-10T04:01:01Z",
    "success_rate": 0.8,
    "history": [
@@ -2873,7 +2873,7 @@
    "count": 49,
    "error": null,
    "shortlisted": 4,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3004,7 +3004,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3135,7 +3135,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3266,7 +3266,7 @@
    "count": 3,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3397,7 +3397,7 @@
    "count": 6,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3528,7 +3528,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3659,7 +3659,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3790,7 +3790,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -3921,7 +3921,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4052,7 +4052,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4183,10 +4183,9 @@
    "count": 1,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 0.992,
    "history": [
-    true,
     true,
     true,
     true,
@@ -4305,6 +4304,7 @@
     true,
     true,
     true,
+    true,
     true
    ]
   },
@@ -4314,7 +4314,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4445,7 +4445,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4576,7 +4576,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4707,7 +4707,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4838,7 +4838,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -4969,7 +4969,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -5099,8 +5099,8 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "shortlisted": 1,
-   "fetched": "2026-12-10T12:01:10Z",
+   "shortlisted": 0,
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -5231,7 +5231,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -5362,7 +5362,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -5493,7 +5493,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -5624,7 +5624,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
@@ -5755,7 +5755,7 @@
    "count": 0,
    "error": null,
    "shortlisted": 0,
-   "fetched": "2026-12-10T12:01:10Z",
+   "fetched": "2026-12-10T14:01:35Z",
    "success_rate": 1.0,
    "history": [
     true,
